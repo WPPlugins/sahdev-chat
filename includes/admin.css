@@ -1,0 +1,9 @@
+#sahdev-chat-own label {
+	display: block;
+	margin-top: 8px;
+	font-weight: 600;
+}
+
+.form-table td:has(input[value="wordpress"]:checked) #sahdev-chat-own {
+	display: none;
+}

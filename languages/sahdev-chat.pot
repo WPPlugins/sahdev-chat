@@ -1,0 +1,157 @@
+# Copyright (C) 2026 Sahdev
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-15T21:37:09+01:00\n"
+"Project-Id-Version: Sahdev Chat 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sahdev-chat\n"
+"X-Domain: sahdev-chat\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: sahdev-chat.php:3
+#: includes/admin.php:17
+#: includes/admin.php:18
+#: includes/admin.php:176
+msgid "Sahdev Chat"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: sahdev-chat.php:4
+msgid "https://chat.sahdev.app/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: sahdev-chat.php:5
+msgid "Adds your Sahdev Chat bubble, an AI live chat, to your website. Paste your bubble key under Settings › Sahdev Chat."
+msgstr ""
+
+#. Author of the plugin
+#: sahdev-chat.php:9
+msgid "Sahdev"
+msgstr ""
+
+#. Author URI of the plugin
+#: sahdev-chat.php:10
+msgid "https://sahdev.app"
+msgstr ""
+
+#: includes/admin.php:55
+msgid "That is not a bubble key. It starts with pub_ followed by 32 letters and digits: copy it from Chat bubbles in Sahdev Chat."
+msgstr ""
+
+#: includes/admin.php:85
+msgid "Settings"
+msgstr ""
+
+#: includes/admin.php:101
+msgid "Paste your bubble key and save it first, then check it."
+msgstr ""
+
+#. translators: %s: the error, such as a timeout.
+#: includes/admin.php:119
+#, php-format
+msgid "Could not reach Sahdev Chat: %s. Try again in a minute."
+msgstr ""
+
+#. translators: %s: this website's domain, such as example.com.
+#: includes/admin.php:125
+#, php-format
+msgid "Your key works and %s is one of the bubble’s websites."
+msgstr ""
+
+#. translators: %s: this website's domain, such as example.com.
+#: includes/admin.php:130
+#, php-format
+msgid "Your key works, but %s is not one of this bubble’s websites, so the bubble will not show here. In Sahdev Chat, open Chat bubbles, edit the bubble and add this domain to its list."
+msgstr ""
+
+#: includes/admin.php:133
+msgid "Sahdev Chat does not know this key, or the bubble is switched off. Copy the key again from Chat bubbles in Sahdev Chat, and check that the bubble is on."
+msgstr ""
+
+#: includes/admin.php:135
+msgid "Sahdev Chat is busy right now. Try again in a minute."
+msgstr ""
+
+#. translators: %d: an HTTP status code.
+#: includes/admin.php:138
+#, php-format
+msgid "Sahdev Chat gave an answer this plugin does not know (code %d). Try again later."
+msgstr ""
+
+#: includes/admin.php:147
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/admin.php:154
+msgid "Turn on “Show the chat bubble” and save to show it."
+msgstr ""
+
+#. translators: %s: link to the Chat bubbles page on sahdev.app.
+#: includes/admin.php:184
+#, php-format
+msgid "Shows your Sahdev Chat bubble on this website. Make a bubble and copy its key under %s in your Sahdev account."
+msgstr ""
+
+#: includes/admin.php:185
+msgid "Chat bubbles"
+msgstr ""
+
+#: includes/admin.php:194
+msgid "Bubble key"
+msgstr ""
+
+#: includes/admin.php:197
+msgid "Starts with pub_. It is public: it is in your website’s pages for every visitor."
+msgstr ""
+
+#: includes/admin.php:201
+msgid "Show"
+msgstr ""
+
+#: includes/admin.php:204
+msgid "Show the chat bubble"
+msgstr ""
+
+#: includes/admin.php:205
+msgid "Hide it from signed-in administrators"
+msgstr ""
+
+#: includes/admin.php:210
+msgid "Where"
+msgstr ""
+
+#: includes/admin.php:213
+msgid "On every page"
+msgstr ""
+
+#: includes/admin.php:214
+msgid "On every page except these:"
+msgstr ""
+
+#: includes/admin.php:217
+msgid "Pages without the bubble"
+msgstr ""
+
+#: includes/admin.php:220
+msgid "One path per line, as in your browser’s address bar. /checkout hides the bubble on /checkout and every page under it."
+msgstr ""
+
+#: includes/admin.php:227
+msgid "Check your key"
+msgstr ""
+
+#: includes/admin.php:228
+msgid "Asks Sahdev Chat whether the saved key works and whether this website is one of the bubble’s websites."
+msgstr ""
+
+#: includes/admin.php:232
+msgid "Check"
+msgstr ""
