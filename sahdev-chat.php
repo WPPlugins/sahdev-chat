@@ -3,7 +3,7 @@
  * Plugin Name:       Sahdev Chat – AI Chatbot & Live Chat for Customer Support and WooCommerce
  * Plugin URI:        https://chat.sahdev.app/wordpress
  * Description:       Adds your Sahdev Chat bubble, an AI live chat, to your website, and connects it to your store's orders and signed-in customers. Set it up under Settings › Sahdev Chat.
- * Version:           1.1.4
+ * Version:           1.1.5
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Sahdev
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SAHDEV_CHAT_VERSION', '1.1.4' );
+define( 'SAHDEV_CHAT_VERSION', '1.1.5' );
 
 // Where the bubble's script and its API live. Only a test site changes it, in wp-config.php.
 if ( ! defined( 'SAHDEV_CHAT_SERVER' ) ) {
@@ -130,7 +130,8 @@ function sahdev_chat_script_tag( $tag, $handle ) {
 		$extra .= ' async';
 	}
 
-	return preg_replace( '/<script\b/', '<script' . $extra, $tag, 1 );
+	// The tag with the src: for signed-in visitors, $tag starts with the inline sign-in script.
+	return preg_replace( '/<script\b(?=[^>]*\ssrc=)/', '<script' . $extra, $tag, 1 );
 }
 add_filter( 'script_loader_tag', 'sahdev_chat_script_tag', 10, 2 );
 

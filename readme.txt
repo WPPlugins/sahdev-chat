@@ -4,7 +4,7 @@ Tags: live chat, ai chatbot, ai chat, customer support, woocommerce
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.4
+Stable tag: 1.1.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,6 +90,9 @@ Yes. That is what the plugin's bridge is for: Sahdev Chat calls your website, an
 2. The chat bubble on a website, answering a customer about their order.
 
 == Changelog ==
+
+= 1.1.5 =
+* Fixed: signed-in visitors get the chat bubble again on sites that fill in the sign-in secret.
 
 = 1.1.4 =
 * A longer plugin name and a clearer description. Nothing else changes.
